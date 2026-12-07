@@ -1,0 +1,31 @@
+🔍 Detecção de Fraudes em Transações Financeiras
+Projeto desenvolvido na DIO utilizando Machine Learning para identificar transações fraudulentas em cartões de crédito.
+
+📌 Objetivo
+Construir modelos capazes de detectar fraudes em um conjunto de dados altamente desbalanceado, comparando diferentes algoritmos e métricas de avaliação.
+
+🛠 Tecnologias
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-Learn
+XGBoost
+SHAP
+📊 Etapas do Projeto
+Análise exploratória dos dados
+Tratamento e preparação dos dados
+Treinamento dos modelos
+Regressão Logística
+Regressão Logística Balanceada
+Random Forest
+Ajuste de hiperparâmetros com GridSearchCV
+Avaliação com Recall, Precision e F1-Score
+Análise da importância das variáveis
+📈 Resultado
+O modelo Random Forest apresentou o melhor desempenho para detecção de fraudes, com melhor equilíbrio entre Recall, Precision e F1-Score.
+
+🚀 Como Executar
+pip install -r requirements.txt
+jupyter notebook
